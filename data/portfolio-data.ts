@@ -203,7 +203,6 @@ export const portfolioData: FileItem[] = [
               icon: "Palette",
               skills: [
                 { name: "React", icon: "Component" },
-                { name: "Next.js",  icon: "Triangle" },
                 { name: "TypeScript",  icon: "FileCode" },
                 { name: "Tailwind CSS", icon: "Paintbrush" },
                 
@@ -214,7 +213,6 @@ export const portfolioData: FileItem[] = [
               icon: "Server",
               skills: [
                 { name: "Node.js",icon: "Hexagon" },
-                { name: "Python",  icon: "Code" },
                 { name: "PHP",  icon: "Code" },
                 { name: "MongoDB",  icon: "Leaf" },
                 { name: "MySQL",  icon: "Database" },
