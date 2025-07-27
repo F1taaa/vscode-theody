@@ -53,7 +53,7 @@ export function ExperienceContent({ experience }: ExperienceContentProps) {
 
     // Backend
     if (techLower.includes("node")) return "bg-[#339933]/20 text-[#339933] border-[#339933]/30"
-    if (techLower.includes("python")) return "bg-[#3776ab]/20 text-[#3776ab] border-[#3776ab]/30"
+  
 
     // Databases
     if (techLower.includes("postgresql") || techLower.includes("postgres"))

@@ -82,7 +82,7 @@ export function ProjectContent({ project }: ProjectContentProps) {
     
     // Backend
     if (techLower.includes("node")) return "bg-[#339933]/20 text-[#339933] border-[#339933]/30"
-    if (techLower.includes("python")) return "bg-[#3776ab]/20 text-[#3776ab] border-[#3776ab]/30"
+   
 
     if (techLower.includes("php")) return "bg-[#777bb4]/20 text-[#777bb4] border-[#777bb4]/30"
     if (techLower.includes("java")) return "bg-[#ed8b00]/20 text-[#ed8b00] border-[#ed8b00]/30"
